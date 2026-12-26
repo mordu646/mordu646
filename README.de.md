@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/mordu646/mordu646/main/assets/banner.svg" width="900" alt="mordu: Fedora-Tools, Touch Bars und Retro-LAN-Partys">
 </p>
 
-🇬🇧 [English version](https://github.com/mordu646/mordu646/blob/main/README.md) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/) · 🎲 [Dicetogether](https://dice-together.bid/)
+🇬🇧 [English version](https://github.com/mordu646/mordu646/blob/main/README.md) · 🏠 [mordulab.bid](https://mordulab.bid) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/) · 🎲 [Dicetogether](https://dice-together.bid/)
 
 ## Hi, ich bin mordu 👋
 
@@ -39,4 +39,4 @@ Das sind inoffizielle Community-Projekte. Open DiskInfo ist ein Port von [LinDis
 Schreib ein Issue im passenden Projekt, auf Deutsch oder Englisch. Die Ausgabe aus dem Terminal hilft sehr.
 
 ---
-by **mordu** · [wiki.mordulab.bid](https://wiki.mordulab.bid)
+by **mordu** · [mordulab.bid](https://mordulab.bid) · [wiki.mordulab.bid](https://wiki.mordulab.bid)
