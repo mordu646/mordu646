@@ -32,12 +32,12 @@ Das sind inoffizielle Community-Projekte. Open DiskInfo ist ein Port von [LinDis
 
 ## Meine Forks
 
-Drei GNOME-Erweiterungen, die ich auf meinem MacBook angepasst habe. Die Änderungen habe ich den Originalprojekten angeboten, alle vier Pull Requests sind offen (Stand 27.12.2026).
+Drei GNOME-Erweiterungen, die ich auf meinem MacBook angepasst habe. Die Änderungen biete ich den Originalprojekten an: Blur my Shell hat meine schon übernommen, die vier anderen Pull Requests sind offen (Stand 27.12.2026).
 
 | Fork | Was ich geändert habe | Dem Original angeboten |
 |---|---|---|
-| **[Settle Lockscreen](https://github.com/mordu646/settle-lockscreen/blob/main/README.de.md)** | Spielt ein Video hinter dem Sperrbildschirm. Neu: klares Bild statt Unschärfe, ein zweites Video für den dunklen Stil, Abspielen bis zum Ende des Clips, und es verträgt sich mit Blur my Shell | [PR 1](https://github.com/uofm-matt/settle-lockscreen/pull/1), [PR 2](https://github.com/uofm-matt/settle-lockscreen/pull/2) |
-| **[Blur my Shell](https://github.com/mordu646/blur-my-shell)** | Richtet die Unschärfe ein, solange der Bildschirm noch dunkel ist. So ruckelt der Desktop nach dem Anmelden weniger. [Was und warum](https://github.com/mordu646/blur-my-shell/blob/master/docs/smoother-login.de.md) | [PR 1423](https://github.com/aunetx/blur-my-shell/pull/1423), eine sanftere Fassung |
+| **[Settle Lockscreen](https://github.com/mordu646/settle-lockscreen/blob/main/README.de.md)** | Spielt ein Video hinter dem Sperrbildschirm. Neu: klares Bild statt Unschärfe, ein zweites Video für den dunklen Stil, Abspielen bis zum Ende des Clips, beide Stile auch auf dem Anmeldebildschirm, und es verträgt sich mit Blur my Shell | [PR 1](https://github.com/uofm-matt/settle-lockscreen/pull/1), [PR 2](https://github.com/uofm-matt/settle-lockscreen/pull/2), [PR 3](https://github.com/uofm-matt/settle-lockscreen/pull/3) |
+| **[Blur my Shell](https://github.com/mordu646/blur-my-shell)** | Richtet die Unschärfe ein, solange der Bildschirm noch dunkel ist. So ruckelt der Desktop nach dem Anmelden weniger. [Was und warum](https://github.com/mordu646/blur-my-shell/blob/master/docs/smoother-login.de.md) | [PR 1423](https://github.com/aunetx/blur-my-shell/pull/1423), eine sanftere Fassung, **übernommen** ✅ |
 | **[Dash2Dock Lite](https://github.com/mordu646/dash2dock-lite)** | Baut das Dock schon beim Einblenden des Bildschirms auf, aus demselben Grund. [Was und warum](https://github.com/mordu646/dash2dock-lite/blob/main/docs/smoother-login.de.md) | [PR 412](https://github.com/icedman/dash2dock-lite/pull/412) |
 
 Die Erweiterungen selbst stammen von [uofm-matt](https://github.com/uofm-matt/settle-lockscreen), [aunetx](https://github.com/aunetx/blur-my-shell) und [icedman](https://github.com/icedman/dash2dock-lite).
