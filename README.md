@@ -28,6 +28,18 @@ sudo dnf install open-diskinfo
 
 These are unofficial community projects. Open DiskInfo is a port of [LinDiskInfo](https://github.com/pacmanics/lindiskinfo) by PacmanicS.
 
+## My forks
+
+Three GNOME extensions that I adapted on my MacBook. I offered the changes to the original projects, and all four pull requests are open (as of 27 December 2026).
+
+| Fork | What I changed | Offered to the original |
+|---|---|---|
+| **[Settle Lockscreen](https://github.com/mordu646/settle-lockscreen)** | Plays a video behind the lock screen. New: a clear picture instead of blur, a second video for the dark style, playing to the end of the clip, and it works alongside Blur my Shell | [PR 1](https://github.com/uofm-matt/settle-lockscreen/pull/1), [PR 2](https://github.com/uofm-matt/settle-lockscreen/pull/2) |
+| **[Blur my Shell](https://github.com/mordu646/blur-my-shell)** | Sets up the blur while the screen is still dark, so the desktop stutters less after login. [What and why](https://github.com/mordu646/blur-my-shell/blob/master/docs/smoother-login.md) | [PR 1423](https://github.com/aunetx/blur-my-shell/pull/1423), a gentler version |
+| **[Dash2Dock Lite](https://github.com/mordu646/dash2dock-lite)** | Builds the dock while the screen is still fading in, for the same reason. [What and why](https://github.com/mordu646/dash2dock-lite/blob/main/docs/smoother-login.md) | [PR 412](https://github.com/icedman/dash2dock-lite/pull/412) |
+
+The extensions themselves are the work of [uofm-matt](https://github.com/uofm-matt/settle-lockscreen), [aunetx](https://github.com/aunetx/blur-my-shell) and [icedman](https://github.com/icedman/dash2dock-lite).
+
 ## Also on my plate
 
 - 🎲 **[Dicetogether](https://github.com/mordu646/dicetogether)** is a self-hosted pen-and-paper table that runs in the browser. [Woitzi](https://github.com/Woitzi) develops it, and I'm level 1 and level 2 support in one person.
