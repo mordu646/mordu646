@@ -4,6 +4,8 @@
 
 🇩🇪 [Deutsche Version](https://github.com/mordu646/mordu646/blob/main/README.de.md) · 🏠 [mordulab.bid](https://mordulab.bid) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/) · 🎲 [Dicetogether](https://dice-together.bid/)
 
+[![Buy Me a Coffee](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
+
 ## Hi, I'm mordu 👋
 
 I build small desktop tools for Fedora and package them so that `dnf` can install them. When I'm not doing that, I help out at a digital pen-and-paper table or look after a wiki about games and hardware up to 2005.
