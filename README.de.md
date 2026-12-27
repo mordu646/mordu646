@@ -4,7 +4,7 @@
 
 🇬🇧 [English version](https://github.com/mordu646/mordu646/blob/main/README.md) · 🏠 [mordulab.bid](https://mordulab.bid) · 📖 [Wiki](https://wiki.mordulab.bid) · 📦 [COPR](https://copr.fedorainfracloud.org/coprs/mordu/) · 🎲 [Dicetogether](https://dice-together.bid/)
 
-[![Buy Me a Coffee](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
+[![Buy Me a Coffee: mordu](https://raw.githubusercontent.com/mordu646/mordu646/main/assets/badges/buy-me-a-coffee.svg)](https://buymeacoffee.com/mordu)
 
 ## Hi, ich bin mordu 👋
 
