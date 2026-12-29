@@ -41,7 +41,7 @@ text{font-family:ui-monospace,"SF Mono","JetBrains Mono","DejaVu Sans Mono",Menl
 <text x="450" y="152" font-size="17" fill="#9db4d0">a handful of servers over SSH</text>
 </g>
 <g class="s" style="animation-delay:-12s">
-<text x="450" y="86" font-size="17" fill="#f4efe4"><tspan fill="#5aa2f5">$ </tspan>python3 -m familytux --demo<tspan class="c" fill="#ffb454">▌</tspan></text>
+<text x="450" y="86" font-size="17" fill="#f4efe4"><tspan fill="#5aa2f5">$ </tspan>sudo dnf install familytux<tspan class="c" fill="#ffb454">▌</tspan></text>
 <text x="450" y="126" font-size="17" fill="#9db4d0">Screen time and updates for</text>
 <text x="450" y="152" font-size="17" fill="#9db4d0">the whole family's Linux PCs</text>
 </g>
