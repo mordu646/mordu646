@@ -21,6 +21,7 @@ I build small desktop tools for Fedora and package them so that `dnf` can instal
 | <img src="https://raw.githubusercontent.com/mordu646/kleeblatt/main/data/bid.mordulab.Kleeblatt.svg" width="36" alt=""> | **[Kleeblatt](https://github.com/mordu646/kleeblatt)** | Watches, updates and backs up a handful of Debian and Ubuntu servers over SSH. Prototype | [Source](https://github.com/mordu646/kleeblatt#install) |
 | <img src="https://raw.githubusercontent.com/mordu646/familytux/main/data/bid.mordulab.FamilyTux.svg" width="36" alt=""> | **[FamilyTux](https://github.com/mordu646/familytux)** | Manages the children's screen time and looks after the whole family's Linux PCs over SSH | [COPR](https://copr.fedorainfracloud.org/coprs/mordu/familytux/) |
 | <img src="https://raw.githubusercontent.com/mordu646/desktop-waechter/main/data/bid.mordulab.DesktopWaechter.svg" width="36" alt=""> | **[Desktop-Wächter](https://github.com/mordu646/desktop-waechter)** | Lets Claude Code use single GNOME apps, only with your approval and with an emergency stop. Beta | [COPR](https://copr.fedorainfracloud.org/coprs/mordu/desktop-waechter/) |
+| <img src="https://raw.githubusercontent.com/mordu646/a2251-fix/main/data/a2251-fix.svg" width="36" alt=""> | **[A2251 Fix](https://github.com/mordu646/a2251-fix)** | Brings Wi-Fi back after suspend on the MacBook Pro A2251 with a T2 chip. Tested on one machine | [Source](https://github.com/mordu646/a2251-fix#install) |
 
 To install one of the COPR packages, enable its COPR first. For example:
 
